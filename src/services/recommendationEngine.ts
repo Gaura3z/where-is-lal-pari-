@@ -10,7 +10,7 @@ import type {
   RecommendedBusOption,
   ScoreBreakdown,
 } from '../types/aiRecommendation';
-import { SupportedLanguage } from '../types/navigation';
+import { SupportedLanguage } from '../types/navigation.ts';
 
 export const DEFAULT_RECOMMENDATION_SCORING_CONFIG: RecommendationScoringConfig = {
   availabilityWeight: 28,

@@ -1,6 +1,6 @@
 import crypto from 'node:crypto';
-import express, { Request, Response, Router } from 'express';
-import { SupabaseClient } from '@supabase/supabase-js';
+import express, { type Request, type Response, type Router } from 'express';
+import type { SupabaseClient } from '@supabase/supabase-js';
 import {
   buildBusSeatConfiguration,
   DEFAULT_CONFIGURABLE_CANCELLATION_RULES,

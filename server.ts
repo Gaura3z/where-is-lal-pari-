@@ -18,10 +18,10 @@
 // =============================================================================
 
 import 'dotenv/config';
-import express, { Request, Response } from 'express';
+import express, { type Request, type Response } from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { createClient, SupabaseClient } from '@supabase/supabase-js';
+import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { createServer as createViteServer } from 'vite';
 import { createOrgManagementRouter } from './server/orgRoutes.ts';
 import { createNotificationRouter } from './server/notificationRoutes.ts';

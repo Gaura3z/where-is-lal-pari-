@@ -4,14 +4,16 @@ export interface PassengerNavItem {
   to: string;
 }
 
-export enum SupportedLanguage {
-  English = 'en',
-  Marathi = 'mr',
-  Hindi = 'hi',
-  Gujarati = 'gu',
-  Kannada = 'kn',
-  Telugu = 'te',
-}
+export const SupportedLanguage = {
+  English: 'en',
+  Marathi: 'mr',
+  Hindi: 'hi',
+  Gujarati: 'gu',
+  Kannada: 'kn',
+  Telugu: 'te',
+} as const;
+
+export type SupportedLanguage = (typeof SupportedLanguage)[keyof typeof SupportedLanguage];
 
 export interface LanguageOption {
   code: SupportedLanguage;

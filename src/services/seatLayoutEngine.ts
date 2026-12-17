@@ -1,10 +1,10 @@
-import {
+import type {
   BusSeatConfigurationSpec,
   ConfigurableCancellationRule,
   PassengerSeatInput,
   SeatCellDefinition,
   SeatLayoutPattern,
-} from '../types/booking';
+} from '../types/booking.ts';
 
 export const DEFAULT_CONFIGURABLE_CANCELLATION_RULES: ConfigurableCancellationRule[] = [
   {

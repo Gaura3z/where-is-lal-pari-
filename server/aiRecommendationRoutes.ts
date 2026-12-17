@@ -1,4 +1,4 @@
-import express, { Request, Response, Router } from 'express';
+import express, { type Request, type Response, type Router } from 'express';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { BookableBusServiceItem } from '../src/types/booking.ts';
 import type { OrderedRouteStopInput } from '../src/types/liveEta.ts';

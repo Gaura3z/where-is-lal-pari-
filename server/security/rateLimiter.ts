@@ -12,12 +12,15 @@ export interface SlidingWindowLimitResult {
 
 export class SlidingWindowRateLimiter {
   private readonly buckets = new Map<string, RateLimitBucket>();
+  private readonly maxRequests: number;
+  private readonly windowMs: number;
+  private readonly maxBuckets: number;
 
-  constructor(
-    private readonly maxRequests: number,
-    private readonly windowMs: number,
-    private readonly maxBuckets = 5000
-  ) {}
+  constructor(maxRequests: number, windowMs: number, maxBuckets = 5000) {
+    this.maxRequests = maxRequests;
+    this.windowMs = windowMs;
+    this.maxBuckets = maxBuckets;
+  }
 
   consume(key: string, nowMs = Date.now()): SlidingWindowLimitResult {
     const windowStart = nowMs - this.windowMs;

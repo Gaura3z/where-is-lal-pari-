@@ -1,4 +1,4 @@
-import {
+import type {
   DelayStatus,
   GpsValidationResult,
   LiveTripEtaEvaluation,
@@ -8,8 +8,8 @@ import {
   RouteStopProgressStatus,
   StaffLiveEtaSummary,
   UpcomingStopArrivalPrediction,
-} from '../types/liveEta';
-import { TripStatus, TripStopEventRecord } from '../types/database';
+} from '../types/liveEta.ts';
+import type { TripStatus, TripStopEventRecord } from '../types/database.ts';
 
 export const GPS_STALE_THRESHOLD_SECONDS = 180; // 3 minutes
 export const GPS_UNAVAILABLE_THRESHOLD_SECONDS = 600; // 10 minutes

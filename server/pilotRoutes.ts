@@ -1,6 +1,6 @@
 import crypto from 'crypto';
-import { Router, Request, Response } from 'express';
-import { SupabaseClient } from '@supabase/supabase-js';
+import { Router, type Request, type Response } from 'express';
+import type { SupabaseClient } from '@supabase/supabase-js';
 import type {
   MsrtcAuthorizationStatus,
   PilotBusReadinessItem,

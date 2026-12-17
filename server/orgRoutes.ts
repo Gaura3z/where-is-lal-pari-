@@ -16,8 +16,8 @@
 //   - CSV/Excel imports never silently overwrite existing records and log every batch.
 // =============================================================================
 
-import express, { Request, Response, Router } from 'express';
-import { SupabaseClient } from '@supabase/supabase-js';
+import express, { Router, type Request, type Response } from 'express';
+import type { SupabaseClient } from '@supabase/supabase-js';
 
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
