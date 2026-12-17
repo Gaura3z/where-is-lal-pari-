@@ -1,0 +1,18 @@
+# Supabase project configuration for Where Is My Lal Pari
+# Ensures public self-registration and Employee ID lookup Edge Functions do not
+# fail with 401 Unauthorized for unauthenticated employees while keeping
+# officer-only provisioning and lifecycle functions strictly JWT-protected.
+
+project_id = "ibqrigmsbgwodebnpslt"
+
+[functions.staff-self-register]
+verify_jwt = false
+
+[functions.staff-employee-login]
+verify_jwt = false
+
+[functions.staff-approve-and-provision]
+verify_jwt = true
+
+[functions.staff-account-lifecycle]
+verify_jwt = true

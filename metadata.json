@@ -1,0 +1,6 @@
+{
+  "name": "Where Is My Lal Pari",
+  "description": "MSRTC bus information and tracking platform for Vaijapur Depot, Maharashtra, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
